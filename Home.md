@@ -5,5 +5,6 @@ Matching Game is a classic elimination of the game which players must remove all
 * [Functionality & MVP ](https://github.com/chen445/Matching/wiki/Functionality-&-MVP)
 * [Technologies](https://github.com/chen445/Matching/wiki/Technologies)
 * [Implementation Timeline](https://github.com/chen445/Matching/wiki/Implementation-Timeline)
+* [Wireframes](https://github.com/chen445/Matching/wiki/Wireframes)
 
 
