@@ -1,5 +1,5 @@
-* vanilla Js
+* Vanilla Js
 * Nodejs and ExpressJs
-* css
-* html
-* sound APIs
+* Css
+* Html
+* Sound APIs
