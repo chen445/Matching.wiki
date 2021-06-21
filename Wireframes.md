@@ -1,0 +1,2 @@
+This app is a single screen with game board. On the top right corner, there will be auto button which player can mute or unmute the background music. In the middle of the screen, there will be a clickable star button for player to start the game.
+![img](https://github.com/chen445/Matching/blob/main/public/images/img.png?raw=true)
